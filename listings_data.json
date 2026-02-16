@@ -1,0 +1,131 @@
+[
+  {
+    "url": "https://www.hotels.com/ho404118/inspired-apartments-barcelona-spain?chkin=2026-08-18&chkout=2026-08-23&top_dp=2938&top_cur=USD",
+    "source": "Hotels.com",
+    "name": "Inspired Apartments",
+    "price": null,
+    "total_price": "$2,938",
+    "location": "Barcelona, Spain",
+    "neighborhood": "Barceloneta Beach",
+    "rating": null,
+    "review_count": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "guests": null,
+    "amenities": [],
+    "raw_data": {
+      "url_price_usd": 2938,
+      "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.hotels.com/ho404118/inspired-apartments-barcelona-spain?chkin=2026-08-18&chkout=2026-08-23&top_dp=2938&top_cur=USD\nCall log:\n  - navigating to \"https://www.hotels.com/ho404118/inspired-apartments-barcelona-spain?chkin=2026-08-18&chkout=2026-08-23&top_dp=2938&top_cur=USD\", waiting until \"networkidle\"\n"
+    }
+  },
+  {
+    "url": "https://www.hotels.com/ho302524/las-ramblas-pasaje-bacardi-apartments-barcelona-spain?chkin=2026-08-18&chkout=2026-08-23&top_dp=2435&top_cur=USD",
+    "source": "Hotels.com",
+    "name": "Las Ramblas Pasaje Bacardi Apartments",
+    "price": null,
+    "total_price": "$2,435",
+    "location": "Barcelona, Spain",
+    "neighborhood": "Barceloneta Beach",
+    "rating": null,
+    "review_count": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "guests": null,
+    "amenities": [],
+    "raw_data": {
+      "url_price_usd": 2435,
+      "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.hotels.com/ho302524/las-ramblas-pasaje-bacardi-apartments-barcelona-spain?chkin=2026-08-18&chkout=2026-08-23&top_dp=2435&top_cur=USD\nCall log:\n  - navigating to \"https://www.hotels.com/ho302524/las-ramblas-pasaje-bacardi-apartments-barcelona-spain?chkin=2026-08-18&chkout=2026-08-23&top_dp=2435&top_cur=USD\", waiting until \"networkidle\"\n"
+    }
+  },
+  {
+    "url": "https://www.hotels.com/ho3808717312/mh-apartments-ramblas/?chkin=2026-08-18&chkout=2026-08-23&top_dp=2066&top_cur=USD",
+    "source": "Hotels.com",
+    "name": "MH Apartments Ramblas",
+    "price": null,
+    "total_price": "$2,066",
+    "location": "Barcelona, Spain",
+    "neighborhood": "El Born",
+    "rating": null,
+    "review_count": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "guests": null,
+    "amenities": [],
+    "raw_data": {
+      "url_price_usd": 2066,
+      "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.hotels.com/ho3808717312/mh-apartments-ramblas/?chkin=2026-08-18&chkout=2026-08-23&top_dp=2066&top_cur=USD\nCall log:\n  - navigating to \"https://www.hotels.com/ho3808717312/mh-apartments-ramblas/?chkin=2026-08-18&chkout=2026-08-23&top_dp=2066&top_cur=USD\", waiting until \"networkidle\"\n"
+    }
+  },
+  {
+    "url": "https://www.hotels.com/ho719936832/?chkin=2026-08-18&chkout=2026-08-23&top_dp=3196&top_cur=USD",
+    "source": "Hotels.com",
+    "name": "Barcelona Apartment (El Born)",
+    "price": null,
+    "total_price": "$3,196",
+    "location": "Barcelona, Spain",
+    "neighborhood": "El Born",
+    "rating": null,
+    "review_count": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "guests": null,
+    "amenities": [],
+    "raw_data": {
+      "url_price_usd": 3196,
+      "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.hotels.com/ho719936832/?chkin=2026-08-18&chkout=2026-08-23&top_dp=3196&top_cur=USD\nCall log:\n  - navigating to \"https://www.hotels.com/ho719936832/?chkin=2026-08-18&chkout=2026-08-23&top_dp=3196&top_cur=USD\", waiting until \"networkidle\"\n"
+    }
+  },
+  {
+    "url": "https://www.airbnb.com/rooms/644063574240339817?adults=6&check_in=2026-08-18&check_out=2026-08-23",
+    "source": "Airbnb",
+    "name": "Port Barcelona",
+    "price": null,
+    "total_price": null,
+    "location": "Barcelona, Spain",
+    "neighborhood": "Barcelona",
+    "rating": null,
+    "review_count": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "guests": null,
+    "amenities": [],
+    "raw_data": {}
+  },
+  {
+    "url": "https://www.airbnb.com/rooms/1002233?adults=6&check_in=2026-08-18&check_out=2026-08-23",
+    "source": "Airbnb",
+    "name": "Airbnb Listing (room 1002233)",
+    "price": null,
+    "total_price": null,
+    "location": "Barcelona, Spain",
+    "neighborhood": "Barcelona",
+    "rating": null,
+    "review_count": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "guests": null,
+    "amenities": [],
+    "raw_data": {
+      "error": "Page load timeout"
+    }
+  },
+  {
+    "url": "https://www.vrbo.com/pdp/lo/23087811?chkin=2026-08-18&chkout=2026-08-23&adults=6&top_dp=403&top_cur=USD",
+    "source": "VRBO",
+    "name": "VRBO Gothic Quarter Property",
+    "price": null,
+    "total_price": "$403",
+    "location": "Barcelona, Spain",
+    "neighborhood": "Gothic Quarter",
+    "rating": null,
+    "review_count": null,
+    "bedrooms": null,
+    "bathrooms": null,
+    "guests": null,
+    "amenities": [],
+    "raw_data": {
+      "error": "Page load timeout",
+      "url_price_usd": 403
+    }
+  }
+]
